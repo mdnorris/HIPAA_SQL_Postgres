@@ -4,6 +4,8 @@ SQL that turns a healthcare provider network's operational data into tables for 
 
 The design is based on a real client need. This repository contains only SQL and no patient data.
 
+Some column mappings are deliberately fabricated and do not reflect the original system.
+
 ## Tables
 
 `create_tables.sql` defines the reporting tables. Each has a matching query that pulls its data from the source system.
